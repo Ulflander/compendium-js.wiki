@@ -1,7 +1,4 @@
-
-## Milestones
-
-#### Version 1
+### 1.0
 
 - ✔ Tokenization
 - ✔ Part-of-Speech tagging
@@ -37,7 +34,7 @@
     - ✔ URL
 - o Use a trie for lexicon querying on runtime
 
-#### Version 2
+#### 2.0
 
 - o Dynamic loading of lexicon, w/ versioning and cache using Application Cache
 - o Use from a Web Worker (threaded processing)
