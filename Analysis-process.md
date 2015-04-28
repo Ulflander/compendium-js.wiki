@@ -1,6 +1,3 @@
-# Analysis process
-
-
 #### Decoding
 
 Handles normalization of HTML entities, and replace some particular slangs.
