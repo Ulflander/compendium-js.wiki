@@ -1,0 +1,1 @@
+[Demo page](http://laumonier.co/compendium-js/example/example.html)
