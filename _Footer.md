@@ -1,0 +1,1 @@
+[Compendium-js](https://github.com/Ulflander/compendium-js), Natural Language Processing for the browser, MIT Licensed
