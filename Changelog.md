@@ -4,6 +4,10 @@
 - PoS tagging for verbs greatly improved
 - Better packing of verbs and nationalities (-2ko)
 - Better filtering of lexicon (-1ko)
+- Reorganised a bit the project
+    - Lexicon data files moved to src/lexicon
+    - Compendium data files moved to src/dictionaries
+- Lot of news tests (isSingular, verbs, lexicon...)
 
 ### v0.0.7
 
