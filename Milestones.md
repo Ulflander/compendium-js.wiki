@@ -35,7 +35,8 @@
 
 - [ ] Date extraction
 - [ ] Dependency parsing
-- [ ] Documentation build/update process
+- [ ] Documentation build & update process
+- [ ] Hosting on JsDelivr CDN
 
 ### v0.3.0
 
