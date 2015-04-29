@@ -1,18 +1,24 @@
+### v0.0.8
 
-### 0.0.7
+- All regular verbs now conjugated (and/or conjugable)
+- PoS tagging for verbs greatly improved
+- Better packing of verbs and nationalities (-2ko)
+- Better filtering of lexicon (-1ko)
+
+### v0.0.7
 
 - Better sentiment profiling for mixed sentiment, in particular when using multiple adverbs
 - Politeness, dirtiness scores
 - Synonyms feature for tokens normalization
     - Used by PoS tagger in case no other method returned a tag
 
-### 0.0.6
+### v0.0.6
 
 - Add `interrogative` and `exclamatory` sentence types
 - Fix low confidence for obvious PoS tagging (CD, SYM...)
 - [Gulpfile] Add test run on live rebuild
 
-### 0.0.5
+### v0.0.5
 
 - Statistics skips punctuation tokens
 - Improve verb inflector
