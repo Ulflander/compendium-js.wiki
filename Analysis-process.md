@@ -4,19 +4,20 @@ Summary:
 - [Analysis process](#analysis-process)
     1. [Decoding](#decoding)
     2. [Lexer](#lexer)
-    3. [Part-of-speech tagging](#part-of-speech-tagging)
-    4. [Detectors](#detectors)
+    3. [Cleaner](#cleaner)
+    4. [Part-of-speech tagging](#part-of-speech-tagging)
+    5. [Detectors](#detectors)
 - [Lexicons](#lexicons)
 
 ## Analysis process
 
 #### Decoding
 
-Handles normalization of HTML entities (e.g. `&amp;` to `&`), and replace some abbreviations that involve some breakpoints chars (e.g. `w/` to `with`).
+Handles decoding of HTML entities (e.g. `&amp;` to `&`), and normalization of some abbreviations that involve breakpoints chars (e.g. `w/` to `with`).
 
 #### Lexer
 
-No good PoS tagging is possible without a good lexer. A lot of efforts have been put into Compendium's lexer, so it provides the right tokens to be analysed. Currently the lexer is a combination of 4 passes:
+No good part-of-speech tagging is possible without a good [lexer](http://en.wikipedia.org/wiki/Lexical_analysis). A lot of efforts have been put into Compendium's lexer, so it provides the right tokens to be analysed. Currently the lexer is a combination of 4 passes:
 
 - A first pass split the text into sentences
 - A second one applies some regular expressions to extract specific portions of the sentences (URLs, emails, emoticons...)
@@ -40,21 +41,21 @@ PoS tagging tests are performed both against the [Penn Treebank](http://www.cis.
 
 #### Detectors
 
-Starting from here various what we call some detectors will handle further analysis of the text. Processors can work at three different levels:
+Starting from here some detectors will handle further analysis of the text. They're in charge to add some metadata to the analysis such as a sentiment score and label, or some general statistics.
+
+These detectors can work at three different levels:
 
 - the token level
 - the sentence level
 - the text (global) level
 
-Token level processors add attributes to each token (sentiment and emphasis scores, normalized token...).
+Token level detectors add attributes to each token (sentiment and emphasis scores, normalized token...).
 
-Sentence level processors work accross many tokens (negation detection, entity recognition, sentiment analysis...).
+Sentence level detectors work accross many tokens (negation detection, entity recognition, sentiment analysis...).
 
-Global level processors (there are none yet) are supposed to provide a global analysis of the whole text: topics, global sentiment labelling...
+Global level detectors (there are none yet) are supposed to provide a global analysis of the whole text: topics, global sentiment labelling...
 
 ## Lexicons
-
-Full version for Node.js uses the lexicon from Mark Watson's FastTag (around 90 000 terms).
 
 Minimal version for the browser contains only a few thousands terms extracted from the full version, and filtered using:
 
@@ -62,3 +63,6 @@ Minimal version for the browser contains only a few thousands terms extracted fr
 - the list of scored sentiments words
 - Compendium suffixes detector
 - Compendium embedded knowledge
+
+Full version for Node.js uses the lexicon from Mark Watson's FastTag (around 90 000 terms).
+
