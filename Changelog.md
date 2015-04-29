@@ -8,6 +8,7 @@
     - Lexicon data files moved to src/lexicon
     - Compendium data files moved to src/dictionaries
 - Lot of news tests (isSingular, verbs, lexicon...)
+- Refactored detectors API so it's a bid less verbose
 
 ### v0.0.7
 
