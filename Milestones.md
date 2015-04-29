@@ -16,9 +16,9 @@
 - [ ] Profiling (sentiment, politeness, type of sentence)
     + [x] Token scoring
     + [x] Scoring consolidation
-    + [ ] Politeness
-        - [ ] Politeness score
-        - [ ] Dirtiness score
+    + [x] Politeness
+        - [x] Politeness score
+        - [x] Dirtiness score
     + [ ] Type of sentence
         - [x] Foreign
         - [x] Headline
@@ -28,13 +28,17 @@
         - [ ] Declarative
         - [ ] Approval
         - [ ] Refusal
-- [ ] Synonyms handler
+- [x] Synonyms handler
 - [ ] Tense detection
 
 ### v0.2.0
 
 - [ ] Date extraction
 - [ ] Dependency parsing
+
+### v0.3.0
+
+- [ ] Full API documentation
 
 ### v1.0.0
 
