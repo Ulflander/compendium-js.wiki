@@ -35,6 +35,7 @@
 
 - [ ] Date extraction
 - [ ] Dependency parsing
+- [ ] Documentation build/update process
 
 ### v0.3.0
 
