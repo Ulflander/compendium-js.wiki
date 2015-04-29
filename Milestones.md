@@ -1,40 +1,46 @@
-### 1.0
+### v0.1.0
 
-- ✔ Tokenization
-- ✔ Part-of-Speech tagging
-- ✔ Inflector (singularization, pluralization)
-- ✔ Acronyms detection
-- ✔ Negation detection
-- o Profiling (sentiment, politeness, type of sentence)
-    + ✔ Token scoring
-    + ✔ Scoring consolidation
-    + o Politeness
-        - o Politeness score
-        - o Dirtiness score
-    + o Type of sentence
-        - ✔ Foreign
-        - ✔ Headline
-        - ✔ Interrogative
-        - ✔ Exclamatory
-        - o Imperative
-        - o Declarative
-        - o Approval
-        - o Refusal
-- o Date extraction
-- o Synonyms manager
-- o Tense detection
-- o Dependency parsing
-- ✔ Example/demo page
-- ✔ Entities extraction
-    - ✔ Proper nouns
-    - ✔ Hashtags
-    - ✔ @usernames, 
-    - ✔ IPs 
-    - ✔ Email address
-    - ✔ URL
-- o Use a trie for lexicon querying on runtime
+- [x] Tokenization
+- [x] Part-of-Speech tagging
+- [x] Inflector (singularization, pluralization)
+- [x] Acronyms detection
+- [x] Negation detection
+- [x] Example/demo page
+- [x] Entities extraction
+    - [x] Proper nouns
+    - [x] Hashtags
+    - [x] @usernames, 
+    - [x] IPs 
+    - [x] Email address
+    - [x] URL
+- [ ] Profiling (sentiment, politeness, type of sentence)
+    + [x] Token scoring
+    + [x] Scoring consolidation
+    + [ ] Politeness
+        - [ ] Politeness score
+        - [ ] Dirtiness score
+    + [ ] Type of sentence
+        - [x] Foreign
+        - [x] Headline
+        - [x] Interrogative
+        - [x] Exclamatory
+        - [ ] Imperative
+        - [ ] Declarative
+        - [ ] Approval
+        - [ ] Refusal
+- [ ] Synonyms handler
+- [ ] Tense detection
 
-#### 2.0
+### v0.2.0
 
-- o Dynamic loading of lexicon, w/ versioning and cache using Application Cache
-- o Use from a Web Worker (threaded processing)
+- [ ] Date extraction
+- [ ] Dependency parsing
+
+### v1.0.0
+
+- [ ] Use a trie for lexicon querying on runtime
+
+#### v2.0
+
+- [ ] Dynamic loading of lexicon, w/ versioning and cache using Application Cache
+- [ ] Use from a Web Worker (threaded processing)
