@@ -66,3 +66,6 @@ Minimal version for the browser contains only a few thousands terms extracted fr
 
 Full version for Node.js uses the lexicon from Mark Watson's FastTag (around 90 000 terms).
 
+## Useful datasets/online APIs to check out for testing
+
+- [Stanford CoreNLP online PoS tagger](http://nlp.stanford.edu:8080/parser/index.jsp)
