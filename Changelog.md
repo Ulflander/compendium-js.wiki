@@ -1,3 +1,10 @@
+### v0.0.9
+
+- Improved token PoS tagging (+0.8% on Penn treebank!):
+    - Order of detectors changed
+    - Better management of composed words
+- First step of scaffolding for dependency parsing feature
+
 ### v0.0.8
 
 - All regular verbs now conjugated (and/or conjugable)
