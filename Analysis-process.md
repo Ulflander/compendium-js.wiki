@@ -6,6 +6,7 @@ Summary:
     2. [Lexer](#lexer)
     3. [Cleaner](#cleaner)
     4. [Part-of-speech tagging](#part-of-speech-tagging)
+    5. [Dependency parsing](#dependency-parsing)
     5. [Detectors](#detectors)
 - [Lexicons](#lexicons)
 
@@ -38,6 +39,28 @@ It's been inspired by the following projects that are worth being checked out:
 - [NLP Compromise](https://github.com/spencermountain/nlp_compromise), another great JS NLP toolkit, with an interesting inflection-based approach
 
 PoS tagging tests are performed both against the [Penn Treebank](http://www.cis.upenn.edu/~treebank/) dataset, to get a global metric of Compendium's PoS tagging efficiency, and against a set of tests generated with the [Stanford PoS tagger](http://nlp.stanford.edu/software/tagger.shtml), double checked with common sense and [another](http://nlpdotnet.com/services/Tagger.aspx) machine-learning oriented tagger.
+
+#### Dependency parsing
+
+Dependency parsing module. Still experimental, and requires a lot of additional rules, but promising.
+
+Inspired in some extent by Syntex from Didier Bourigault [ref. (fr)](http://slideplayer.fr/slide/1150457/).
+
+Constraint based. Constraints are:
+
+- The governor is the head of the sentence (it doesnt have a master)
+- When possible, the governor is the first conjugated verb of the sentence
+- All other tokens must have a master
+- A token can have one and only one master
+- A master can have one or many dependencies
+- If no master is found for a token, then its master is the governor
+
+Parsing is done through several passes:
+
+1. First pass define direct dependencies from left to right
+2. Second pass define direct dependencies from right to left
+3. Third pass consolidate linked indirect dependencies using existing masters
+4. Final pass consolidate unlinked indirect dependencies
 
 #### Detectors
 
