@@ -13,6 +13,9 @@
     - [x] IPs 
     - [x] Email address
     - [x] URL
+- [ ] Dependency parsing
+    - [x] Basic parsing (engine running, few tests)
+    - [ ] Reliable parsing (engine reliable ~50 tests minimum)
 - [ ] Profiling (sentiment, politeness, type of sentence)
     + [x] Token scoring
     + [x] Scoring consolidation
@@ -33,8 +36,8 @@
 
 ### v0.2.0
 
+- [ ] Advanced dependency parsing (150+ tests)
 - [ ] Date extraction
-- [ ] Dependency parsing
 - [ ] Documentation build & update process
 - [ ] Hosting on JsDelivr CDN
 
@@ -46,7 +49,7 @@
 
 - [ ] Use a trie for lexicon querying on runtime
 
-#### v2.0
+### v2.0
 
 - [ ] Dynamic loading of lexicon, w/ versioning and cache using Application Cache
 - [ ] Use from a Web Worker (threaded processing)
