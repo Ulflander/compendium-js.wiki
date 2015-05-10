@@ -1,16 +1,16 @@
 
 Summary:
 
-- [Analysis process](#analysis-process)
-    1. [Decoding](#decoding)
-    2. [Lexer](#lexer)
-    3. [Cleaner](#cleaner)
-    4. [Part-of-speech tagging](#part-of-speech-tagging)
-    5. [Dependency parsing](#dependency-parsing)
-    5. [Detectors](#detectors)
-- [Lexicons](#lexicons)
+1. [Decoding](#decoding)
+2. [Lexer](#lexer)
+3. [Cleaner](#cleaner)
+4. [Part-of-speech tagging](#part-of-speech-tagging)
+5. [Dependency parsing](#dependency-parsing)
+6. [Detectors](#detectors)
 
-## Analysis process
+See also: 
+
+- [Lexicons](#lexicons)
 
 #### Decoding
 
