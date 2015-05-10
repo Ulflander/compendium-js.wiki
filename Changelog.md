@@ -1,4 +1,4 @@
-### V0.0.10
+### v0.0.10
 
 - Basically working dependency parsing
 - Bug fixes/improvements
