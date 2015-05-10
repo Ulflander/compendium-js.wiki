@@ -1,6 +1,7 @@
 ### v0.1.0
 
 - [x] Tokenization
+- [x] Synonyms handler
 - [x] Part-of-Speech tagging
 - [x] Noun inflector (singularization, pluralization)
 - [ ] Verbs inflector + lexicons
@@ -25,6 +26,7 @@
     + [x] Politeness
         - [x] Politeness score
         - [x] Dirtiness score
+    + [ ] Tense detection
     + [ ] Type of sentence
         - [x] Foreign
         - [x] Headline
@@ -34,8 +36,6 @@
         - [ ] Declarative
         - [ ] Approval
         - [ ] Refusal
-- [x] Synonyms handler
-- [ ] Tense detection
 
 ### v0.2.0
 
