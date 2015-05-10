@@ -12,9 +12,15 @@ If you wish to contribute to Compendium, here are the steps in order to setup Co
 
 #### Setup env
 
+Clone the repository:
+
+    git@github.com:Ulflander/compendium-js.git
+
+Install the dependencies using npm:
+
     npm install
 
-then, in order to initialize the build process:
+then, initialise the build process with:
 
     mkdir build && gulp lexicon
 
@@ -22,15 +28,15 @@ then, in order to initialize the build process:
 
 Compendium requires `gulp` for the build process. Install it globally using `npm install -g gulp`.
 
-Use `gulp` command to build and watch the source files for changes for live rebuild.
+Use `gulp` command to build and watch the source files for changes for live testing and rebuild.
 
 #### Test
 
-Compendium uses `nodeunit` for running the tests. 
-Install it with `npm install nodeunit -g`. Use `nodeunit test/*.js` to run the tests.
+Compendium uses `nodeunit` to run the unit tests. 
+Install it with `npm install nodeunit -g`. Use `nodeunit test/*.js` or `node test` to run the tests.
 
 #### Run Penn Treebank benchmark
 
-`node benchmark/run.js` will run Compendium against a selection of the Penn Treebank dataset.
+`node test/benchmark/run.js` will run Compendium against a selection of the Penn Treebank dataset.
 
 
