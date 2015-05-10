@@ -2,7 +2,10 @@
 
 - [x] Tokenization
 - [x] Part-of-Speech tagging
-- [x] Inflector (singularization, pluralization)
+- [x] Noun inflector (singularization, pluralization)
+- [ ] Verbs inflector + lexicons
+    - [x] Regular verbs
+    - [ ] Irregular verbs
 - [x] Acronyms detection
 - [x] Negation detection
 - [x] Example/demo page
