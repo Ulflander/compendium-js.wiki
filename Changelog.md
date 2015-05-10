@@ -1,3 +1,12 @@
+### V0.0.10
+
+- Basically working dependency parsing
+- Bug fixes/improvements
+    - [Fix critical issue using stem when singularised should be used](https://github.com/Ulflander/compendium-js/commit/e849f6ef045c34a62f5b2ad3007fcce036e704a1#diff-ea6cb38c1319d13eb22324a8df5b9616R62)
+- Bit of project cleanup
+    - Move benchmark folder to test/
+    - Remove find utility (use grep!)
+
 ### v0.0.9
 
 - Improved token PoS tagging (+0.8% on Penn treebank!):
