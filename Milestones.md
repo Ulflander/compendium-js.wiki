@@ -26,7 +26,7 @@
     + [x] Politeness
         - [x] Politeness score
         - [x] Dirtiness score
-    + [ ] Tense detection
+    + [ ] Basic tense detection
     + [ ] Type of sentence
         - [x] Foreign
         - [x] Headline
