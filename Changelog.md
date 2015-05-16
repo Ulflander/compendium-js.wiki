@@ -1,3 +1,10 @@
+### v0.0.12
+
+- Remove annoying `console.log`
+- Few new Brill rules
+- Better looking example page + readme screenshot
+- Fix bug that skipped lot of emoticons when building lexicons 
+
 ### v0.0.11
 
 - Verbs
