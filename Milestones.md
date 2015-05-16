@@ -1,12 +1,11 @@
 ### v0.1.0
 
-- [x] Tokenization
 - [x] Synonyms handler
 - [x] Part-of-Speech tagging
 - [x] Noun inflector (singularization, pluralization)
-- [ ] Verbs inflector + lexicons
+- [x] Verbs inflector + lexicons
     - [x] Regular verbs
-    - [ ] Irregular verbs
+    - [x] Irregular verbs
 - [x] Acronyms detection
 - [x] Negation detection
 - [x] Example/demo page
@@ -26,7 +25,9 @@
     + [x] Politeness
         - [x] Politeness score
         - [x] Dirtiness score
-    + [ ] Basic tense detection
+    + [x] Basic tense detection
+        - [x] Verb based
+        - [ ] Modal based
     + [ ] Type of sentence
         - [x] Foreign
         - [x] Headline
@@ -39,6 +40,8 @@
 
 ### v0.2.0
 
+- [ ] Lexer
+    - [ ] Merge sentences that only contain emoticons with the previous sentence
 - [ ] Advanced dependency parsing (150+ tests)
 - [ ] Date extraction
 - [ ] Documentation build & update process
