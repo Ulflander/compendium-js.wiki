@@ -1,3 +1,18 @@
+### v0.0.11
+
+- Verbs
+    - Irregular verbs conjugation + integration in lexicon
+    - Regular verbs in Lexicon
+    - Basic tense detection (for simple sentences, based on dependency parsing)
+- Numerous new Brill's rules for PoS tagging (92.519% on Penn Treebank)
+- Improved dependency parsing
+- Trie class interface
+- Bit of code documentation
+- Sentence detectors are now applied directly in analysis sentence loop (not anymore in a dedicated second loop)
+- New attributes for tokens (`is_verb`, `infinitive`, `is_noun`, `plural`, `singular`)
+- `*in` > `*ing` inference (if a word ends with `in`, is not in lexicon, and the same word plus `g` exists in lexicon, then infer it as `VBG`)
+- New tests 
+
 ### v0.0.10
 
 - Basically working dependency parsing
