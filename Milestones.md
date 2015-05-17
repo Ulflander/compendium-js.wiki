@@ -33,7 +33,7 @@
         - [x] Headline
         - [x] Interrogative
         - [x] Exclamatory
-        - [ ] Imperative
+        - [x] Imperative
         - [ ] Declarative
         - [ ] Approval
         - [ ] Refusal
