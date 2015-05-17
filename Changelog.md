@@ -4,7 +4,8 @@
     - Missing `'re` contraction
     - Lexer bit too greedy with emoticons (was catching `-s` in `inter-sport`)
 - Improved dependency parsing
-    - Third ranks of governors, more governors candidates
+    - Third rank of governors
+    - More governor tag candidates
 - Sentence type `imperative` by looking up for `VB` governors
 - New Brill rules
 
