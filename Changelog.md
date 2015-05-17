@@ -1,3 +1,13 @@
+### v0.0.13
+
+- Fix issues
+    - Missing `'re` contraction
+    - Lexer bit too greedy with emoticons (was catching `-s` in `inter-sport`)
+- Improved dependency parsing
+    - Third ranks of governors, more governors candidates
+- Sentence type `imperative` by looking up for `VB` governors
+- New Brill rules
+
 ### v0.0.12
 
 - Remove annoying `console.log`
