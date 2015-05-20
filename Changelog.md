@@ -1,3 +1,13 @@
+### v0.0.14
+
+- Remove cleaner step (replaced by synonyms handler)
+- Sentence types: add `approval` type
+- Dependency parsing: add new governors ranks
+- Token attributes: add `is_punc` attribute
+- Add new Brill rules (+0.1% on Penn Treebank)
+- Statistics: add `words` stat (number of actual words in a sentence: tokens length - punc, emots...)
+- New tests + some tests refactoring
+
 ### v0.0.13
 
 - Fix issues
