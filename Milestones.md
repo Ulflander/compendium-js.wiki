@@ -35,7 +35,7 @@
         - [x] Exclamatory
         - [x] Imperative
         - [ ] Declarative
-        - [ ] Approval
+        - [x] Approval
         - [ ] Refusal
 
 ### v0.2.0
