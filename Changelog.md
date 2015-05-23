@@ -1,3 +1,8 @@
+### v0.0.15
+
+- Sentence types: add `refusal` type
+- Negation detection slight refactoring (negation is expended to negation mark master verb)
+
 ### v0.0.14
 
 - Remove cleaner step (replaced by synonyms handler)
