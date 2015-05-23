@@ -36,7 +36,7 @@
         - [x] Imperative
         - [ ] Declarative
         - [x] Approval
-        - [ ] Refusal
+        - [x] Refusal
 
 ### v0.2.0
 
