@@ -1,3 +1,9 @@
+### v0.0.16
+
+- Sentiment analysis: better "mixed" tagging by comparing amplitude to score in the case of low score + medium amplitude
+- Better handling of quotes (lexer, PoS)
+- Slight cleanup of some lexicon symbols (**, ***, \`\`...)
+
 ### v0.0.15
 
 - Sentence types: add `refusal` type
