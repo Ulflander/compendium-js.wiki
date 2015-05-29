@@ -1,3 +1,11 @@
+### v0.0.17
+
+- New dependency parsing rules and tests
+- New PoS rules
+- Fix some token sentiment scores being skipped when building lexicon
+- Add experimental dependency-based sentiment score propagation
+- Allow lexicon sentiment scores to be floats
+
 ### v0.0.16
 
 - Sentiment analysis: better "mixed" tagging by comparing amplitude to score in the case of low score + medium amplitude
