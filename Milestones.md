@@ -1,5 +1,9 @@
 ### v0.1.0
 
+- [ ] Lexicon
+    - [x] Base lexicon
+    - [x] Sentiment lexicon
+    - [ ] Filter verb inflections when building packed lexicon
 - [x] Synonyms handler
 - [x] Part-of-Speech tagging
 - [x] Noun inflector (singularization, pluralization)
