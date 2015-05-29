@@ -1,3 +1,7 @@
+### v0.0.18
+
+- Fix infinite loop in dependency parsing
+
 ### v0.0.17
 
 - New dependency parsing rules and tests
