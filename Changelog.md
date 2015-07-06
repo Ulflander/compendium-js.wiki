@@ -1,3 +1,18 @@
+### v0.0.20
+
+- Fix [#3](https://github.com/Ulflander/compendium-js/issues/3): `raw` field is a reconstruction of the sentence, not the actual `raw` string. Fixed by providing the real raw string.
+- Scaffolds some code for multilingual use of compendium - for now one build per language
+    - Add post processors to lexer for language-specific tokens handling
+    - Reorganize sources to have a clean multilingual directory structure (to be continued)
+    - Create gulp build tasks for french language
+    - Add initial tests for french language
+
+### v0.0.19
+
+- Minor improvements of english dependency parsing with new tests
+- Minor improvements of profiling
+- NER fixes
+
 ### v0.0.18
 
 - Fix infinite loop in dependency parsing
