@@ -1,3 +1,18 @@
+### v0.0.22
+
+- Better `like` token handling: transform into preposition when possible (`I like that` vs `It's like that`)
+- Better `have` token handling: rarely a noun
+- Roman numerals handling (`Chapter IV`, `Henri III`)
+- Improved Natural Entity Recognition (more patterns such as `IO2009`, `CamelCased Inc.`, `Henry III`...)
+- Bug fixes
+    - Avoid duplicate items in lexicon (leading to wrong PoS tagging and sentiment analysis)
+    - Avoid `raw` tokens being normalized
+
+### v0.0.21
+
+- Fix Missing infinitives for some verb tokens
+- Add `tense` attribute to verb tokens
+
 ### v0.0.20
 
 - Fix [#3](https://github.com/Ulflander/compendium-js/issues/3): `raw` field is a reconstruction of the sentence, not the actual `raw` string. Fixed by providing the real raw string.
