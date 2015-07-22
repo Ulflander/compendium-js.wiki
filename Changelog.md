@@ -4,7 +4,7 @@
 - Numeric tokens now provide a `value` attribute representing the real value of the number, typed as Javascript `number`
 - Fix `singular` attributes for noun token not being set
 - Detectors can now be executed before dependency parsing
-    - `compendium.detectors.add` is deprecated in favor of `compendium.detectors.after`
+    - `compendium.detectors.add` is deprecated in favor of `compendium.detectors.after`, will be removed in v1.0.0
     - `compendium.detectors.after` registers detectors that will be executed after dependency parsing 
     - `compendium.detectors.before` registers detectors that will be executed before dependency parsing 
 
