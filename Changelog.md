@@ -1,3 +1,13 @@
+### v0.0.23
+
+- Improvements of `interrogative` type detection (fix of some test cases, add new test cases)
+- Numeric tokens now provide a `value` attribute representing the real value of the number, typed as Javascript `number`
+- Fix `singular` attributes for noun token not being set
+- Detectors can now be executed before dependency parsing
+    - `compendium.detectors.add` is deprecated in favor of `compendium.detectors.after`
+    - `compendium.detectors.after` registers detectors that will be executed after dependency parsing 
+    - `compendium.detectors.before` registers detectors that will be executed before dependency parsing 
+
 ### v0.0.22
 
 - Better `like` token handling: transform into preposition when possible (`I like that` vs `It's like that`)
