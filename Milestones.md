@@ -1,7 +1,8 @@
 ### v0.1.0
 
-Planned for august 2015
+Planned for end of september, 2015
 
+- [ ] Full API documentation
 - [x] Example/demo page
 - [x] Lexicon [en]
     - [x] Base lexicon
@@ -46,10 +47,23 @@ Planned for august 2015
 
 ### v0.2.0
 
-Planned for october 2015
+Planned for december 2015
 
-- [ ] Full API documentation
+- [ ] Documentation build & update process
+- [ ] Hosting on JsDelivr CDN (minimal version)
+- [ ] Use a trie for lexicon querying on runtime
+- [ ] Sentence sections extraction
 - [ ] Date extraction [en]
+- [ ] Lexer [multilingual]
+    - [ ] Merge sentences that only contain emoticons with the previous sentence
+- [ ] Advanced dependency parsing (150+ tests) [en]
+- [ ] Code ready for new language implementations
+
+### v3.0
+
+Planned for june 2016
+
+- [ ] Dynamic loading of lexicon, w/ versioning and cache using Application Cache [minimal version]
 - [ ] Lexicon [fr]
     - [ ] Base lexicon
     - [ ] Sentiment lexicon
@@ -58,8 +72,7 @@ Planned for october 2015
     - [ ] Irregular verbs
 - [ ] Part-of-Speech tagging [fr]
 - [ ] Noun inflector (singularization, pluralization) [fr]
-- [ ] Lexer
-    - [ ] Merge sentences that only contain emoticons with the previous sentence
+- [ ] Basic dependency parsing (50+ tests) [fr]
 - [ ] Profiling 
     + [ ] Type of sentence [fr]
         - [ ] Foreign
@@ -70,24 +83,3 @@ Planned for october 2015
         - [ ] Declarative
         - [ ] Approval
         - [ ] Refusal
-- [ ] Advanced dependency parsing (150+ tests) [en]
-- [ ] Basic dependency parsing (50+ tests) [fr]
-
-### v0.3.0
-
-Planned for november 2015
-
-- [ ] Advanced dependency parsing (150+ tests) [fr]
-
-### v1.0.0
-
-Planned for december 2015
-
-- [ ] Documentation build & update process
-- [ ] Hosting on JsDelivr CDN
-- [ ] Use a trie for lexicon querying on runtime
-
-### v2.0
-
-- [ ] Dynamic loading of lexicon, w/ versioning and cache using Application Cache
-- [ ] Use from a Web Worker (threaded processing)
