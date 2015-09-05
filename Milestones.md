@@ -1,6 +1,6 @@
 ### v1.0.0
 
-Planned for end of september, 2015
+Planned for end of september, 2015. Warning: see deprecation notices in the v1.0 release notes draft.
 
 - [ ] Full API documentation
 - [x] Example/demo page
