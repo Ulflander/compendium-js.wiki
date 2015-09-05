@@ -1,4 +1,4 @@
-### v0.1.0
+### v1.0.0
 
 Planned for end of september, 2015
 
@@ -46,7 +46,7 @@ Planned for end of september, 2015
         - [x] Approval
         - [x] Refusal
 
-### v0.2.0
+### v1.1.0
 
 Planned for december 2015
 
@@ -60,7 +60,7 @@ Planned for december 2015
 - [ ] Advanced dependency parsing (150+ tests) [en]
 - [ ] Code ready for new language implementations
 
-### v3.0
+### v2.0
 
 Planned for june 2016
 
