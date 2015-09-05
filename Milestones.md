@@ -35,6 +35,7 @@ Planned for end of september, 2015
     + [x] Basic tense detection [multilingual]
         - [x] Verb based
         - [ ] Modal based
+        - [ ] Conditional
     + [ ] Type of sentence [en]
         - [x] Foreign
         - [x] Headline
