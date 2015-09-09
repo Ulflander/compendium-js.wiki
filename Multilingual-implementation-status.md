@@ -24,8 +24,8 @@
 - [ ] Lexicon
 - [ ] Sentiment file
 - [ ] Most common words
-- [ ] Verbs conjugations (irregular)
 - [ ] Verbs infinitives (regular)
+- [ ] Verbs conjugations (irregular)
 - [ ] Brill's rules
 - [ ] Unambiguous suffixes
 - [ ] Synonyms
