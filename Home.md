@@ -4,7 +4,7 @@ As for now this wiki is quite tiny, but it gives some insight on the why and how
 
 The [analysis process description](analysis-process) explains the text processing recipe, from the Lexer to the detectors.
 
-See the [changelog](changelog) for the development status and the eventual breaking changes, and the [milestones](milestones) page to know what's going up.
+See the [changelog](changelog) for the development status and the eventual breaking changes, and the [milestones](milestones) page for the upcoming releases notes.
 
 ## Contribute
 
