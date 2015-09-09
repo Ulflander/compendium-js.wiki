@@ -25,7 +25,7 @@
 - [ ] Sentiment file
 - [ ] Most common words
 - [ ] Verbs conjugations (irregular)
-- [ ] Verbs infinitive form (regular)
+- [ ] Verbs infinitives (regular)
 - [ ] Brill's rules
 - [ ] Unambiguous suffixes
 - [ ] Synonyms
