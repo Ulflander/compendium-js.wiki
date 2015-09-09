@@ -1,6 +1,8 @@
 ## Modules
 
 * [ ] Inflector
+    * [ ] Noun inflector (singular/plural)
+    * [ ] Verb inflector (conjugation)
 * [x] Lexer
 * [x] Statistics
 * [ ] Compendium
