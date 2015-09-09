@@ -1,0 +1,31 @@
+## Modules
+
+- [ ] Inflector
+- [x] Lexer
+- [x] Statistics
+- [ ] Compendium
+- [ ] PoS Tagger
+- [ ] Detectors (before dependency parsing)
+    - [ ] Basic token (token detector)
+    - [ ] Numeric (token detector)
+    - [x] Breakpoint (token detector)
+    - [ ] Entity token level (token detector)
+    - [ ] Entity sentence level first pass (sentence detector)
+    - [ ] Type first pass (sentence detector)
+    - [ ] Numeric (sentence detector)
+- [ ] Dependency parser
+- [ ] Detectors (after dependency parsing)
+    - [ ] Negation detector (sentence detector)
+    - [ ] Type second pass (sentence detector)
+    - [x] Sentiment (sentence detector)
+
+# French data files
+
+- [ ] Lexicon
+- [ ] Sentiment file
+- [ ] Most common words
+- [ ] Regular verbs infinitive form
+- [ ] Irregular verbs conjugations
+- [ ] Brill's rules
+- [ ] Unambiguous suffixes
+- [ ] Synonyms
