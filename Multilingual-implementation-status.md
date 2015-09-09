@@ -25,7 +25,6 @@
 * [ ] Sentiment file
 * [ ] Top french words list
 * [ ] Infinitive verbs (regular)
-* [ ] Verbs (regular, infinitives)
 * [ ] Verbs conjugations (irregular)
 * [ ] Brill's rules
 * [ ] Unambiguous suffixes
