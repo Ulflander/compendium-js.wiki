@@ -1,1 +1,1 @@
-[Compendium-js](https://github.com/Ulflander/compendium-js), Natural Language Processing for the browser, MIT Licensed
+[Compendium-js](https://github.com/Ulflander/compendium-js), English NLP for Node.js and the browser, MIT Licensed
