@@ -19,12 +19,12 @@
     * [ ] Type second pass (sentence detector)
     * [x] Sentiment (sentence detector)
 
-# French data files
+## French data files
 
 * [ ] Lexicon
 * [ ] Sentiment file
-* [ ] Most common words
-* [  ] Verbs (regular, infinitives)
+* [ ] Top french words list
+* [ ] Verbs (regular, infinitives)
 * [ ] Verbs conjugations (irregular)
 * [ ] Brill's rules
 * [ ] Unambiguous suffixes
