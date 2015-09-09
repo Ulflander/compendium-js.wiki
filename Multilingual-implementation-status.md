@@ -6,6 +6,9 @@
 * [x] Lexer
 * [x] Statistics
 * [ ] Compendium
+    * [ ] Multilingual
+        * [ ] NNP! exceptions
+    * [ ] Fr
 * [ ] PoS Tagger
 * [ ] Detectors (before dependency parsing)
     * [ ] Basic token (token detector)
