@@ -8,7 +8,7 @@ All the following modules must be reviewed and english specifics extracted.
 * [ ] Compendium
     * [ ] Multilingual
         * [ ] NNP! exceptions
-* [ ] PoS Tagger
+* [x] PoS Tagger
 * [ ] Detectors (before dependency parsing)
     * [ ] Basic token (token detector)
     * [ ] Numeric (token detector)
@@ -30,6 +30,11 @@ All the following modules must be reviewed and english specifics extracted.
     * [ ] Noun inflector (singular/plural)
     * [ ] Verb inflector (conjugation)
 * [ ] Dependency parser
+* [ ] PoS tagger specifics
+
+## English modules to be implemented for multilingual
+
+* [x] PoS tagger specifics
 
 ## French data files
 
