@@ -4,6 +4,7 @@
     * [ ] Noun inflector (singular/plural)
     * [ ] Verb inflector (conjugation)
 * [x] Lexer
+* [ ] Decoder
 * [x] Statistics
 * [ ] Compendium
     * [ ] Multilingual
